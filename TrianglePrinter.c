@@ -3,9 +3,9 @@
 
 void printPyramid(int n)
 {
-   // makes even 'n' odd 
     n += 2; //it's working don't touch it!
     
+   // makes even 'n' odd 
     if(n % 2 == 0) n++;
 
     // range that expands downwards
